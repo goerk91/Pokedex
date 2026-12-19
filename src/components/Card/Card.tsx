@@ -52,6 +52,7 @@ const Card = (props: ICardProps) => {
     <StyledCard>
       <div id="image">
         <img
+          alt=""
           src={
             props.currentData?.sprites.other.dream_world.front_default ||
             "Error: props.currentData hat keine Daten. Siehe Card.tsx"
